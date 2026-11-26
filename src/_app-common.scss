@@ -1,43 +1,180 @@
-@import '@nativescript/theme/core';
-@import '@nativescript/theme/default';
 
-// Place any CSS rules you want to apply on both iOS and Android here.
-// This is where the vast majority of your CSS code goes.
+// ==========================================
+// MENU LATERAL PERSONALIZADO - NOTICIASAPP
+// ==========================================
 
-// Font icon class
-.fab {
-  font-family: 'Font Awesome 5 Brands', 'fa-brands-400';
-  font-weight: 400;
+.menu-lateral {
+  background-color: #FFFFFF;
 }
 
-.fas {
-  font-family: 'Font Awesome 5 Free', 'fa-solid-900';
+// ==========================================
+// ENCABEZADO DEL MENU
+// ==========================================
+
+.menu-encabezado {
+  background-color: #183C65;
+  padding: 25 15;
+}
+
+.menu-logo {
+  width: 75;
+  height: 75;
+  horizontal-align: center;
+  margin-bottom: 10;
+  border-radius: 12;
+  border-width: 1;
+  border-color: #FFFFFF;
+}
+
+.menu-marca {
+  color: #FFFFFF;
+  font-size: 25;
+  font-weight: bold;
+  text-align: center;
+}
+
+.menu-descripcion {
+  color: #DCE8F5;
+  font-size: 13;
+  text-align: center;
+  margin-top: 5;
+}
+
+// ==========================================
+// CUERPO DEL MENU
+// ==========================================
+
+.menu-cuerpo {
+  background-color: #FFFFFF;
+}
+
+.menu-opciones {
+  padding: 12;
+}
+
+.menu-seccion {
+  font-size: 11;
+  font-weight: bold;
+  color: #8793A2;
+  margin: 12 10 8 10;
+}
+
+// ==========================================
+// OPCIONES DE NAVEGACION
+// ==========================================
+
+.menu-item {
+  height: 46;
+  padding: 4 8;
+  margin-bottom: 4;
+  border-radius: 8;
+}
+
+.menu-icono {
+  color: #183C65;
+  font-size: 18;
+  horizontal-align: center;
+  vertical-align: middle;
+}
+
+.menu-texto {
+  color: #344054;
+  font-size: 15;
+  font-weight: normal;
+  text-align: left;
+  horizontal-align: stretch;
+  vertical-align: middle;
+}
+
+// ==========================================
+// OPCION SELECCIONADA
+// ==========================================
+
+.menu-seleccionado {
+  background-color: #E8F0FE;
+
+  .menu-texto {
+    color: #183C65;
+    font-weight: bold;
+  }
+
+  .menu-icono {
+    color: #183C65;
+  }
+}
+
+// ==========================================
+// SEPARADORES
+// ==========================================
+
+.menu-separador {
+  height: 1;
+  background-color: #E2E8F0;
+  margin: 10 5;
+}
+
+// ==========================================
+// PIE DEL MENU
+// ==========================================
+
+.menu-pie {
+  background-color: #F4F7FB;
+  padding: 12;
+  border-top-width: 1;
+  border-top-color: #E2E8F0;
+}
+
+.menu-pie-marca {
+  color: #183C65;
+  font-size: 13;
+  font-weight: bold;
+  text-align: center;
+}
+
+.menu-version {
+  color: #64748B;
+  font-size: 11;
+  text-align: center;
+  margin-top: 3;
+}
+
+// ==========================================
+// FUENTES DE LOS ICONOS
+// ==========================================
+
+.menu-icono.fas {
+  font-family: "Font Awesome 5 Free", "fa-solid-900";
   font-weight: 900;
 }
 
-.far {
-  font-family: 'Font Awesome 5 Free', 'fa-regular-400';
+.menu-icono.far {
+  font-family: "Font Awesome 5 Free", "fa-regular-400";
   font-weight: 400;
 }
 
-// Common page class
-.page__content {
-  &-icon,
-  &-placeholder {
-    color: const(grey);
-    font-size: 20;
-    vertical-align: center;
-    horizontal-align: center;
-  }
+// ==========================================
+// BARRA SUPERIOR - NOTICIASAPP
+// ==========================================
 
-  &-icon {
-    font-size: 72;
-    vertical-align: top;
-    margin-top: 20%;
-  }
+.barra-superior {
+  background-color: #183C65;
+  color: #FFFFFF;
 }
 
-// Drawer navigation custom styles
-.nt-drawer__header-image {
-  color: const(grey);
+.barra-icono {
+  font-family: "Font Awesome 5 Free", "fa-solid-900";
+  font-weight: 900;
+  font-size: 22;
+  color: #FFFFFF;
+  horizontal-align: center;
+  vertical-align: middle;
+}
+
+.barra-titulo {
+  color: #FFFFFF;
+  font-size: 20;
+  font-weight: bold;
+  text-align: left;
+  horizontal-align: stretch;
+  vertical-align: middle;
 }

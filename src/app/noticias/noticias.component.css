@@ -1,0 +1,35 @@
+
+/* Estilos generales de NoticiasApp */
+
+.contenedor-noticias {
+  padding: 20;
+}
+
+.titulo-plataforma {
+  font-size: 24;
+  font-weight: bold;
+  margin-bottom: 15;
+}
+
+.subtitulo-noticias {
+  font-size: 20;
+  margin-bottom: 10;
+}
+
+.tarjeta-noticia {
+  background-color: #E8F0FE;
+  padding: 15;
+  margin-bottom: 10;
+  border-radius: 8;
+}
+
+.texto-noticia {
+  font-size: 16;
+  color: #183C65;
+}
+
+.boton-agregar {
+  background-color: #183C65;
+  color: white;
+  margin-top: 15;
+}

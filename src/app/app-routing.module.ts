@@ -1,3 +1,4 @@
+
 import { NgModule } from '@angular/core'
 import { Routes } from '@angular/router'
 import { NativeScriptRouterModule } from '@nativescript/angular'
@@ -23,6 +24,12 @@ const routes: Routes = [
   {
     path: 'settings',
     loadChildren: () => import('~/app/settings/settings.module').then((m) => m.SettingsModule),
+  },
+
+  // Nuevo módulo de Noticias
+  {
+    path: 'noticias',
+    loadChildren: () => import('~/app/noticias/noticias.module').then((m) => m.NoticiasModule),
   },
 ]
 

@@ -1,69 +1,160 @@
+
 <RadSideDrawer [drawerTransition]="sideDrawerTransition">
-  <GridLayout tkDrawerContent rows="auto, *" class="nt-drawer__content">
-    <StackLayout row="0" class="nt-drawer__header">
-      <Image class="nt-drawer__header-image fas t-36" src="font://&#xf2bd;"></Image>
-      <Label class="nt-drawer__header-brand" text="User Name"></Label>
-      <Label class="nt-drawer__header-footnote" text="username@mail.com"></Label>
+
+  <GridLayout tkDrawerContent rows="auto, *, auto" class="menu-lateral">
+
+    <!-- Encabezado personalizado -->
+    <StackLayout row="0" class="menu-encabezado">
+
+      <Image
+        src="res://noticias_icon"
+        class="menu-logo">
+      </Image>
+
+      <Label
+        text="NoticiasApp"
+        class="menu-marca">
+      </Label>
+
+      <Label
+        text="Tu espacio de información"
+        class="menu-descripcion">
+      </Label>
+
     </StackLayout>
 
-    <ScrollView row="1" class="nt-drawer__body">
-      <StackLayout>
+    <!-- Opciones del menú -->
+    <ScrollView row="1" class="menu-cuerpo">
+
+      <StackLayout class="menu-opciones">
+
+        <Label
+          text="NAVEGACIÓN PRINCIPAL"
+          class="menu-seccion">
+        </Label>
+
+        <!-- Home -->
         <GridLayout
-          columns="auto, *"
-          class="nt-drawer__list-item"
-          [class.-selected]="isComponentSelected('/home')"
-          (tap)="onNavItemTap('/home')"
-        >
-          <Label col="0" text="&#xf015;" class="nt-icon fas"></Label>
-          <Label col="1" text="Home" class="p-r-10"></Label>
+          columns="40, *"
+          class="menu-item"
+          [class.menu-seleccionado]="isComponentSelected('/home')"
+          (tap)="onNavItemTap('/home')">
+
+          <Label col="0" text="&#xf015;" class="nt-icon fas menu-icono"></Label>
+          <Label col="1" text="Home" class="menu-texto"></Label>
+
         </GridLayout>
 
+        <!-- Browse -->
         <GridLayout
-          columns="auto, *"
-          class="nt-drawer__list-item"
-          [class.-selected]="isComponentSelected('/browse')"
-          (tap)="onNavItemTap('/browse')"
-        >
-          <Label col="0" text="&#xf1ea;" class="nt-icon far"></Label>
-          <Label col="1" text="Browse" class="p-r-10"></Label>
+          columns="40, *"
+          class="menu-item"
+          [class.menu-seleccionado]="isComponentSelected('/browse')"
+          (tap)="onNavItemTap('/browse')">
+
+          <Label col="0" text="&#xf1ea;" class="far menu-icono"></Label>
+          <Label col="1" text="Browse" class="menu-texto"></Label>
+
         </GridLayout>
 
+        <!-- Search -->
         <GridLayout
-          columns="auto, *"
-          class="nt-drawer__list-item"
-          [class.-selected]="isComponentSelected('/search')"
-          (tap)="onNavItemTap('/search')"
-        >
-          <Label col="0" text="&#xf002;" class="nt-icon fas"></Label>
-          <Label col="1" text="Search" class="p-r-10"></Label>
+          columns="40, *"
+          class="menu-item"
+          [class.menu-seleccionado]="isComponentSelected('/search')"
+          (tap)="onNavItemTap('/search')">
+
+          <Label col="0" text="&#xf002;" class="nt-icon fas menu-icono"></Label>
+          <Label col="1" text="Search" class="menu-texto"></Label>
+
         </GridLayout>
 
+        <!-- Featured -->
         <GridLayout
-          columns="auto, *"
-          class="nt-drawer__list-item"
-          [class.-selected]="isComponentSelected('/featured')"
-          (tap)="onNavItemTap('/featured')"
-        >
-          <Label col="0" text="&#xf005;" class="nt-icon fas"></Label>
-          <Label col="1" text="Featured" class="p-r-10"></Label>
+          columns="40, *"
+          class="menu-item"
+          [class.menu-seleccionado]="isComponentSelected('/featured')"
+          (tap)="onNavItemTap('/featured')">
+
+          <Label col="0" text="&#xf005;" class="nt-icon fas menu-icono"></Label>
+          <Label col="1" text="Featured" class="menu-texto"></Label>
+
         </GridLayout>
 
-        <StackLayout class="hr"></StackLayout>
+        <StackLayout class="menu-separador"></StackLayout>
 
+        <Label
+          text="GESTIÓN DE NOTICIAS"
+          class="menu-seccion">
+        </Label>
+
+        <!-- Noticias -->
         <GridLayout
-          columns="auto, *"
-          class="nt-drawer__list-item"
-          [class.-selected]="isComponentSelected('/settings')"
-          (tap)="onNavItemTap('/settings')"
-        >
-          <Label col="0" text="&#xf013;" class="nt-icon fas"></Label>
-          <Label col="1" text="Settings" class="p-r-10"></Label>
+          columns="40, *"
+          class="menu-item"
+          [class.menu-seleccionado]="isComponentSelected('/noticias')"
+          (tap)="onNavItemTap('/noticias')">
+
+          <Label col="0" text="&#xf1ea;" class="far menu-icono"></Label>
+          <Label col="1" text="Noticias" class="menu-texto"></Label>
+
         </GridLayout>
+
+        <!-- Agregar noticia -->
+        <GridLayout
+          columns="40, *"
+          class="menu-item"
+          [class.menu-seleccionado]="isComponentSelected('/noticias/agregar')"
+          (tap)="onNavItemTap('/noticias/agregar')">
+
+          <Label col="0" text="&#xf067;" class="nt-icon fas menu-icono"></Label>
+          <Label col="1" text="Agregar noticia" class="menu-texto"></Label>
+
+        </GridLayout>
+
+        <StackLayout class="menu-separador"></StackLayout>
+
+        <Label
+          text="CONFIGURACIÓN"
+          class="menu-seccion">
+        </Label>
+
+        <!-- Settings -->
+        <GridLayout
+          columns="40, *"
+          class="menu-item"
+          [class.menu-seleccionado]="isComponentSelected('/settings')"
+          (tap)="onNavItemTap('/settings')">
+
+          <Label col="0" text="&#xf013;" class="nt-icon fas menu-icono"></Label>
+          <Label col="1" text="Settings" class="menu-texto"></Label>
+
+        </GridLayout>
+
       </StackLayout>
+
     </ScrollView>
+
+    <!-- Pie del menú -->
+    <StackLayout row="2" class="menu-pie">
+
+      <Label
+        text="NoticiasApp"
+        class="menu-pie-marca">
+      </Label>
+
+      <Label
+        text="Versión 1.0.0"
+        class="menu-version">
+      </Label>
+
+    </StackLayout>
+
   </GridLayout>
 
+  <!-- Contenido principal de la aplicación -->
   <GridLayout tkMainContent>
     <page-router-outlet></page-router-outlet>
   </GridLayout>
+
 </RadSideDrawer>

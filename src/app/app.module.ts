@@ -1,3 +1,4 @@
+
 import { NgModule, NO_ERRORS_SCHEMA } from '@angular/core'
 import { NativeScriptModule } from '@nativescript/angular'
 import { NativeScriptUISideDrawerModule } from 'nativescript-ui-sidedrawer/angular'
@@ -5,10 +6,17 @@ import { NativeScriptUISideDrawerModule } from 'nativescript-ui-sidedrawer/angul
 import { AppRoutingModule } from './app-routing.module'
 import { AppComponent } from './app.component'
 
+// Importamos nuestro servicio de noticias
+import { NoticiasService } from './domain/noticias.service'
+
 @NgModule({
   bootstrap: [AppComponent],
   imports: [AppRoutingModule, NativeScriptModule, NativeScriptUISideDrawerModule],
   declarations: [AppComponent],
+
+  // Registramos el servicio a nivel global
+  providers: [NoticiasService],
+
   schemas: [NO_ERRORS_SCHEMA],
 })
 export class AppModule {}

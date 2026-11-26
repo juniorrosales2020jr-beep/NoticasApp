@@ -1,9 +1,21 @@
-<ActionBar class="action-bar">
+﻿<ActionBar class="barra-superior">
   <NavigationButton visibility="hidden"></NavigationButton>
-  <GridLayout columns="50, *">
-    <Label class="action-bar-title" text="Settings" colSpan="2"></Label>
 
-    <Label class="fas" text="&#xf0c9;" (tap)="onDrawerButtonTap()"></Label>
+  <GridLayout columns="50, *" width="100%">
+
+    <Label
+      col="0"
+      class="nt-icon fas barra-icono"
+      text="&#xf0c9;"
+      (tap)="onDrawerButtonTap()">
+    </Label>
+
+    <Label
+      col="1"
+      class="barra-titulo"
+      text="Settings">
+    </Label>
+
   </GridLayout>
 </ActionBar>
 
@@ -11,3 +23,4 @@
   <Label class="page__content-icon fas" text="&#xf013;"></Label>
   <Label class="page__content-placeholder" text="<!-- Page content goes here -->"></Label>
 </GridLayout>
+

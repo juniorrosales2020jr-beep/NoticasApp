@@ -1,0 +1,73 @@
+﻿
+<ActionBar class="barra-superior">
+  <NavigationButton visibility="hidden"></NavigationButton>
+
+  <GridLayout columns="50, *" width="100%">
+
+    <Label
+      col="0"
+      class="nt-icon fas barra-icono"
+      text="&#xf0c9;"
+      (tap)="onDrawerButtonTap()">
+    </Label>
+
+    <Label
+      col="1"
+      class="barra-titulo"
+      text="Agregar noticia">
+    </Label>
+
+  </GridLayout>
+</ActionBar>
+
+<ScrollView>
+
+  <StackLayout padding="20">
+
+    <Label
+      text="Nueva noticia"
+      fontSize="24"
+      fontWeight="bold"
+      marginBottom="20">
+    </Label>
+
+    <Label
+      text="Contenido de la noticia"
+      fontSize="16">
+    </Label>
+
+    <TextView
+      [(ngModel)]="nuevaNoticia"
+      hint="Escribe una noticia..."
+      height="120"
+      borderWidth="1"
+      borderColor="#CCCCCC"
+      borderRadius="8"
+      padding="10"
+      marginTop="10">
+    </TextView>
+
+    <Label
+      [text]="mensajeError"
+      color="red"
+      textWrap="true"
+      marginTop="10">
+    </Label>
+
+    <Button
+      text="Guardar noticia"
+      (tap)="guardarNoticia()"
+      backgroundColor="#183C65"
+      color="white"
+      marginTop="15">
+    </Button>
+
+    <Button
+      text="Cancelar"
+      (tap)="cancelar()">
+    </Button>
+
+  </StackLayout>
+
+</ScrollView>
+
